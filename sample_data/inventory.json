@@ -1,0 +1,13 @@
+{
+ "s3_buckets": [
+  {"name": "demo-public-assets", "block_public_access": false, "encrypted": false},
+  {"name": "demo-backups", "block_public_access": true, "encrypted": true}
+ ],
+ "security_groups": [
+  {"id": "sg-demo-web", "ingress": [{"cidr": "0.0.0.0/0", "from_port": 443, "to_port": 443}]},
+  {"id": "sg-demo-admin", "ingress": [{"cidr": "0.0.0.0/0", "from_port": 22, "to_port": 22}]}
+ ],
+ "iam_users": [
+  {"name": "demo-dev", "console_access": true, "mfa": false, "access_key_ages": [140]}
+ ]
+}
